@@ -9,6 +9,7 @@ const required = [
   'assets/keyframes/desktop-16x9',
   'assets/clips-flow/desktop-16x9',
   'assets/archives',
+  'assets/scroll-preview',
   'units',
   'dist/melificacao-desktop-1080p.mp4',
   'dist/melificacao-mobile-1080p.mp4',
@@ -25,6 +26,7 @@ for (let i = 1; i <= 9; i++) {
   check('assets/clips-flow/desktop-16x9/VideoMel' + n + '.mp4');
   check('assets/archives/videomel' + n + '.zip');
   check('units/videomel' + n + '/index.html');
+  check('assets/scroll-preview/chapter-' + n + '.webp');
   for (let frame = 0; frame < 180; frame++) {
     check('units/videomel' + n + '/quadros/' + String(frame).padStart(3, '0') + '.jpg');
   }
