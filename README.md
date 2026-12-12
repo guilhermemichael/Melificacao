@@ -83,6 +83,3 @@ Ver [prompts de produção](prompts/production.md).
 ### Sound design opcional (vídeo linear)
 
 Abelha: zumbido desacelerado e cliques sutis. Colmeia: deslize de madeira e fluxo de vento. Microscópico: subgrave líquido e tilintares cristalinos. A versão de rolagem permanece muda.
-
-
-> **Estado da publicação:** código e HTMLs enviados. O acervo de mídia ainda aguarda transferência; o projeto completo está preservado no commit local `dbc6b3d9dd1eb92716ba129f648ec57e3c9570b0`.
