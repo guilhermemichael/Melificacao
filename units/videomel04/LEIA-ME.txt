@@ -1,0 +1,5 @@
+PÁGINA COM VÍDEO NA ROLAGEM
+
+index.html é a página pronta. A pasta quadros guarda as imagens do vídeo.
+Para colocar no ar de graça e sem marca, use o Cloudflare Pages (dash.cloudflare.com > Workers e Pages > Criar aplicação > Pages > Arrastar e soltar) e arraste a PASTA inteira. Também funciona no Netlify Drop (desligue o selo em Project configuration > General).
+Não envie só o index.html: sem a pasta quadros o vídeo não aparece.

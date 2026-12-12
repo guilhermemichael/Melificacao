@@ -85,4 +85,4 @@ Ver [prompts de produção](prompts/production.md).
 Abelha: zumbido desacelerado e cliques sutis. Colmeia: deslize de madeira e fluxo de vento. Microscópico: subgrave líquido e tilintares cristalinos. A versão de rolagem permanece muda.
 
 
-> **Estado da publicação:** documentação inicial. O acervo completo de mídia e a experiência integrada estão preservados no commit local `dbc6b3d9dd1eb92716ba129f648ec57e3c9570b0`, aguardando transferência ao repositório.
+> **Estado da publicação:** código e HTMLs enviados. O acervo de mídia ainda aguarda transferência; o projeto completo está preservado no commit local `dbc6b3d9dd1eb92716ba129f648ec57e3c9570b0`.
