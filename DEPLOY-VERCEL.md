@@ -44,3 +44,9 @@ Abra a página local em http://localhost:8000.
 A versão vertical é uma adaptação com margens pretas, não uma produção vertical nativa. O projeto preserva os materiais originais e não depende de APIs externas para executar a animação.
 
 Documentação oficial: https://vercel.com/docs/project-configuration/vercel-json e https://vercel.com/docs/builds/configure-a-build.
+
+## Motor HD com entrada condicionada ao preload
+
+A versão principal usa 1.433 quadros JPEG originais (1600 × 900; sem redimensionamento ou recompressão), concatenados em 48 pacotes binários durante o build. O manifesto mapeia cada quadro por posição e tamanho e registra o SHA-256 de cada pacote. O master Full HD de 15 segundos serve como fallback durante saltos bruscos. O navegador carrega integralmente os pacotes e o master antes de liberar a página; o volume de entrada é aproximadamente 221 MB.
+
+Os pacotes são versionados e armazenados no Cache Storage quando disponível. O motor também mantém os blobs carregados durante a sessão e limita o número de quadros decodificados simultaneamente. O navegador pode remover cache persistente por restrições de espaço; a tela de preparação reaparece nesses casos. O modo de movimento reduzido continua disponível e não exige o preload completo.

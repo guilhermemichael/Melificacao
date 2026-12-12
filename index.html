@@ -8,12 +8,17 @@
 <link rel="stylesheet" href="style.css">
 <script src="experience.js" defer></script>
 </head>
-<body>
+<body class="preloading">
+<div id="hd-loader" class="hd-loader" role="status" aria-live="polite">
+  <div class="load-inner"><p class="load-brand">MELIFICAÇÃO / EXPERIÊNCIA CINEMATOGRÁFICA</p><h2>Preparando a jornada.</h2><p id="load-message">Carregando os quadros originais em alta resolução. A experiência abre quando estiver pronta.</p><progress id="load-progress" max="100" value="0"></progress><p id="load-count">0% · Preparando mídia</p><button id="load-retry" hidden type="button">Tentar novamente</button></div>
+</div>
+<noscript><style>.hd-loader{display:none!important}.preloading{overflow:auto!important}</style></noscript>
 <header><a href="#inicio">MELIFICAÇÃO<span> / 01–08</span></a><a href="#unidades">Explorar os atos ↗</a></header>
 <main>
 <section id="inicio" class="journey" aria-label="Jornada visual do mel">
 <div class="stage">
 <img id="poster" src="assets/keyframes/desktop-16x9/FotoMel01.png" alt="Abelha dourada em suspensão">
+<video id="hd-master" muted playsinline preload="none" aria-hidden="true"></video>
 <canvas id="visual" aria-hidden="true"></canvas>
 <div class="copy"><p id="eyebrow">01 / A ORIGEM</p><h1 id="headline">A arquitetura<br>líquida do mel.</h1><p id="description">Uma jornada da coleta do néctar à maturação do mel.</p></div>
 <div class="controls"><label for="progress">Percorrer a jornada</label><input id="progress" type="range" min="0" max="1000" value="0" aria-label="Progresso da jornada"><output id="percent">0%</output></div>

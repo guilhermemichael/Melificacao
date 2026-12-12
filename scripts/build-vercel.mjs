@@ -1,3 +1,4 @@
+import { buildHdPacks } from './build-hd-packs.mjs';
 import { cpSync, mkdirSync, existsSync, statSync, readdirSync, rmSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -48,6 +49,7 @@ function count(dir) {
   }
   return { files, bytes };
 }
+buildHdPacks(root, output);
 const result = count(output);
 console.log('Melificação: 8 unidades + 1.440 quadros verificados.');
 console.log('Saída public/: ' + result.files + ' arquivos / ' + (result.bytes / 1e6).toFixed(1) + ' MB.');
